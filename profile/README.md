@@ -1,8 +1,17 @@
 # Ask Mo | اسأل مو
 
-Ask Mo is Mohamed Aboshanab’s independent bilingual project. Start with a question, compare two options, and build a first outline at [askmo.im](https://askmo.im/). The Alfa version lets you try these ideas as the project develops. The journal records what we build and what we learn.
+Ask Mo is a VISXA, Inc. project led by Mohamed Aboshanab. We test AI tools for research and source checking in English and Arabic. One of our first questions is whether an Arabic question can lead readers back to the exact passage in an English source. Try the Alfa version to ask a question, compare two options, or build a first outline at [askmo.im](https://askmo.im/).
 
-اسأل مو مشروع مستقل يطوّره محمد أبو شنب بالعربية والإنجليزية. ابدأ بسؤال، وقارن بين خيارين، ثم ضع مخططًا أوليًا لأفكارك. يمكنك [تجربة النسخة الأولية](https://askmo.im/) أو متابعة يوميات التطوير للاطلاع على التجارب وما تعلّمناه منها.
+«اسأل مو» مشروع تابع لشركة VISXA, Inc. بقيادة محمد أبو شنب. نختبر أدوات الذكاء الاصطناعي للبحث والتحقق من المصادر بالعربية والإنجليزية. من أسئلتنا الأولى: هل يمكن لسؤال بالعربية أن يقود القارئ إلى الفقرة التي تجيب عنه في مصدر إنجليزي؟ تتيح [النسخة الأولية](https://askmo.im/) طرح سؤال ومقارنة خيارين وإعداد مخطط أولي.
+
+## Follow the project | تابع المشروع
+
+- [GitHub organization | مؤسسة المشروع على GitHub](https://github.com/Ask-Mo)
+- [GitLab project and journal | المشروع واليوميات على GitLab](https://gitlab.com/maboshanab/askmo)
+- [Project directory on GitHub | دليل المشاريع](https://github.com/Ask-Mo/askmo-projects)
+- [Public website repository | مستودع الموقع](https://github.com/Ask-Mo/ask-mo.github.io)
+- [Ask Mo on Bluesky | اسأل مو على بلوسكاي](https://bsky.app/profile/ask-mo.bsky.social)
+- Contact | للتواصل: [mo@visxa.com](mailto:mo@visxa.com)
 
 ## Development journal | يوميات التطوير
 
