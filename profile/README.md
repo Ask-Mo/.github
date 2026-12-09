@@ -10,7 +10,7 @@ Ask Mo is a VISXA, Inc. project led by Mohamed Aboshanab. We test AI tools for r
 - [GitLab project and journal | المشروع واليوميات على GitLab](https://gitlab.com/maboshanab/askmo)
 - [Project directory on GitHub | دليل المشاريع](https://github.com/Ask-Mo/askmo-projects)
 - [Public website repository | مستودع الموقع](https://github.com/Ask-Mo/ask-mo.github.io)
-- [Ask Mo on Bluesky | اسأل مو على بلوسكاي](https://bsky.app/profile/ask-mo.bsky.social)
+- [Ask Mo on Bluesky | اسأل مو على بلوسكاي](https://bsky.app/profile/askmo.im)
 - Contact | للتواصل: [mo@visxa.com](mailto:mo@visxa.com)
 
 ## Development journal | يوميات التطوير
